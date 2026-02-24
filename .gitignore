@@ -1,0 +1,9 @@
+Debug/
+Release/
+*.bak
+*.out
+*.obj
+*.d
+*.map
+*.log
+.metadata/
